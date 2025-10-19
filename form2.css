@@ -1,0 +1,132 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.box{
+    width: 100%;
+    min-height: 100px;
+    border: 1px solid black;
+    margin: auto;
+    background-color: aquamarine;
+}
+
+.form-data
+{
+    width: 50%;
+    min-height: 100px;
+    border: 1px solid red;
+    text-align: center;
+    background-color: white;
+    margin: auto;
+}
+
+.form-data h2
+{
+    font-size: 28px;
+    text-align: center;
+    padding: 10px;
+    font-family: sans-serif;
+    font-weight: 900;
+}
+
+#reg-hr
+{
+    width: 55%;
+    margin: auto;
+    margin-bottom: 10px;
+    border: 1px solid black;
+}
+
+.form-data table
+{
+    width: 90%;
+    padding: auto;
+    margin: auto;
+}
+
+.form-data table, tr, td
+{
+    /* border: 1px solid black; */
+    border-collapse: collapse;
+    padding: 10px;
+}
+
+.form-data input{
+    width: 80%;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+#contact-hr
+{
+    width: 80%;
+    margin: auto;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    border: 1px solid black;
+}
+
+.form-data #contact
+{
+    width: 80%;
+    margin: auto;
+    padding: 0%;
+    border: 1px solid black;
+    background-color: rgb(176, 176, 176);
+    font-size: 24px;
+    text-align: center;
+    font-family: sans-serif;
+    font-weight: 800;
+    margin-bottom: 10PX;
+    margin-top: 10px;
+}
+
+.form-data #other-info
+{
+    width: 88%;
+}
+
+.form-data #payment-info
+{
+    width: 92%;
+}
+
+
+.form-data #payment-td1
+{
+    width: 40%;
+}
+.form-data #payment-td2
+{
+    width: 30%;
+}
+
+.form-data #p-tr
+{
+    width: 94%;
+    margin: auto;
+    /* margin-left: 50px; */
+    text-align: center;
+    font-size: 14px;
+    font-family: sans-serif;
+    margin-top: 20px;
+}
+
+#web-p
+{
+    font-size: 12px;
+    margin-bottom: 12px;
+    text-align: center;
+    font-family: sans-serif;
+    margin-top: 20px;
+}
+
+#dev-p
+{
+    font-size: 40px;
+    text-align: center;
+    font-family: sans-serif;
+    margin-top: 20px;
+}

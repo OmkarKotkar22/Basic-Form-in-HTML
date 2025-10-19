@@ -1,0 +1,57 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.box
+{
+    width: 45%;
+    min-height: 100px;
+    border: 1px solid black;
+    margin: auto;
+}
+
+.form-data
+{
+    width: 100%;
+    min-height: 100px;
+    /* border: 1px solid red; */
+    background-color: rgba(241, 149, 172, 0.735);
+    padding: 10px;
+}
+
+.form-data h2
+{
+    text-align: center;
+    padding: 10px;
+    font-family: sans-serif;
+    font-weight: 500;
+}
+
+.form-data table{
+    width: 100%;
+
+}
+
+.form-data table, tr, td
+{
+    /* border: 1px solid black; */
+    border-collapse: collapse;
+    padding : 10px;
+    font-family: sans-serif;
+}
+
+.form-data input{
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+}
+
+.form-data select{
+    width: 100%;
+    padding: 10px;
+    color: gray;
+}
+
